@@ -24,7 +24,7 @@ router.post('/login', (req, res) => {
 
         //Si la contraseña es válida, genera un token y lo envía
         const token = generateToken({id: user.idusuario, cedula: user.cedula});
-        res.json({ message: 'Inicio de sesión exitoso', idusuario: user.idusuario,token});
+        res.json({ message: 'Logueo exitoso', idusuario: user.idusuario,token});
 
     });
 })
